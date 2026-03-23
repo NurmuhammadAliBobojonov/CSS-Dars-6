@@ -1,0 +1,39 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+nav{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 70px;
+    width: 100%;
+    background-color: green;
+    position: fixed;
+    top: 0;
+}
+h1{
+    font-size: 33px;
+    font-family: sans-serif;
+    color: wheat;
+}
+
+nav ul{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    list-style: none;
+    gap: 50px;
+    font-size: 18px;
+}
+
+nav  ul li a{
+    text-decoration: none;
+    color: wheat;
+    font-family: sans-serif;
+    font-size: 18px;
+}
+p{
+    margin-top: 70px;
+}
